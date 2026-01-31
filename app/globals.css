@@ -1,0 +1,363 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.98 0 0);
+  --foreground: oklch(0.1 0 0);
+  --card: oklch(0.99 0 0);
+  --card-foreground: oklch(0.1 0 0);
+  --popover: oklch(0.99 0 0);
+  --popover-foreground: oklch(0.1 0 0);
+  --primary: oklch(0.65 0.19 258.5);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.62 0.16 186);
+  --secondary-foreground: oklch(0.99 0 0);
+  --muted: oklch(0.88 0.01 0);
+  --muted-foreground: oklch(0.4 0 0);
+  --accent: oklch(0.72 0.18 198);
+  --accent-foreground: oklch(0.99 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.9 0.01 0);
+  --input: oklch(0.96 0.01 0);
+  --ring: oklch(0.65 0.19 258.5);
+  --chart-1: oklch(0.65 0.19 258.5);
+  --chart-2: oklch(0.62 0.16 186);
+  --chart-3: oklch(0.72 0.18 198);
+  --chart-4: oklch(0.55 0.18 45);
+  --chart-5: oklch(0.68 0.15 320);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.96 0.01 0);
+  --sidebar-foreground: oklch(0.1 0 0);
+  --sidebar-primary: oklch(0.65 0.19 258.5);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.62 0.16 186);
+  --sidebar-accent-foreground: oklch(0.99 0 0);
+  --sidebar-border: oklch(0.9 0.01 0);
+  --sidebar-ring: oklch(0.65 0.19 258.5);
+}
+
+.dark {
+  --background: oklch(0.12 0 0);
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.18 0 0);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.18 0 0);
+  --popover-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.65 0.19 258.5);
+  --primary-foreground: oklch(0.12 0 0);
+  --secondary: oklch(0.62 0.16 186);
+  --secondary-foreground: oklch(0.95 0 0);
+  --muted: oklch(0.3 0 0);
+  --muted-foreground: oklch(0.65 0 0);
+  --accent: oklch(0.72 0.18 198);
+  --accent-foreground: oklch(0.12 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.95 0 0);
+  --border: oklch(0.25 0 0);
+  --input: oklch(0.2 0 0);
+  --ring: oklch(0.65 0.19 258.5);
+  --chart-1: oklch(0.65 0.19 258.5);
+  --chart-2: oklch(0.62 0.16 186);
+  --chart-3: oklch(0.72 0.18 198);
+  --chart-4: oklch(0.55 0.18 45);
+  --chart-5: oklch(0.68 0.15 320);
+  --sidebar: oklch(0.14 0 0);
+  --sidebar-foreground: oklch(0.95 0 0);
+  --sidebar-primary: oklch(0.65 0.19 258.5);
+  --sidebar-primary-foreground: oklch(0.95 0 0);
+  --sidebar-accent: oklch(0.62 0.16 186);
+  --sidebar-accent-foreground: oklch(0.12 0 0);
+  --sidebar-border: oklch(0.25 0 0);
+  --sidebar-ring: oklch(0.65 0.19 258.5);
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Print Styles */
+@media print {
+  /* Hide non-printable elements */
+  .print\:hidden {
+    display: none !important;
+  }
+
+  /* Hide non-essential sections in print */
+  /* Hide CSV Import, Filter Bar, Export buttons */
+  [class*="csv-import"],
+  [class*="filter-bar"],
+  [class*="export-data"] {
+    display: none !important;
+  }
+
+  /* Alternative approach: hide by component wrapper if they have specific classes */
+  main > div > div:first-child,  /* CSV Import section */
+  main > div > [class*="import-status"], /* Import status banner */
+  main > div > [class*="filter"], /* Filter bar */
+  main > div > [class*="export"], /* Export section */
+  main > div > [class*="quick-"] /* Quick filters/actions */ {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  /* Page setup */
+  @page {
+    size: A4;
+    margin: 10mm;
+    orphans: 3;
+    widows: 3;
+  }
+
+  /* Main content */
+  main {
+    background: white;
+    color: black;
+  }
+
+  /* Header */
+  header {
+    display: none;
+  }
+
+  /* Print header title */
+  .print-title::before {
+    content: "Support Dashboard Report";
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+  .print-date::after {
+    content: " - " attr(data-print-date);
+    display: block;
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  /* Sections */
+  .px-6 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .py-8 {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .space-y-8 > * {
+    margin-bottom: 24px;
+  }
+
+  /* Cards and sections */
+  .rounded-lg,
+  .rounded-xl {
+    page-break-inside: avoid;
+  }
+
+  /* Charts */
+  svg {
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    page-break-inside: avoid;
+  }
+
+  tr {
+    page-break-inside: avoid;
+  }
+
+  th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    font-size: 11px;
+  }
+
+  th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+  }
+
+  /* Metrics Grid */
+  .grid {
+    page-break-inside: avoid;
+  }
+
+  /* Alert and status badges */
+  [class*="bg-emerald"],
+  [class*="bg-red"],
+  [class*="bg-yellow"],
+  [class*="bg-blue"] {
+    background: none;
+    border: 1px solid #999;
+  }
+
+  /* Remove shadows for print */
+  [class*="shadow"] {
+    box-shadow: none;
+  }
+
+  /* Text colors */
+  [class*="text-emerald"],
+  [class*="text-green"] {
+    color: #000;
+  }
+
+  [class*="text-red"] {
+    color: #000;
+  }
+
+  [class*="text-yellow"] {
+    color: #000;
+  }
+
+  [class*="text-blue"] {
+    color: #000;
+  }
+
+  /* Borders */
+  [class*="border-emerald"],
+  [class*="border-red"],
+  [class*="border-yellow"],
+  [class*="border-blue"] {
+    border-color: #999 !important;
+  }
+
+  /* Charts - ensure SVGs are visible */
+  canvas {
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+
+  /* Prevent page breaks in critical sections */
+  .metric-card,
+  .chart-container {
+    page-break-inside: avoid;
+  }
+
+  /* Footer info */
+  .print-footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #ddd;
+    font-size: 10px;
+    color: #666;
+    text-align: center;
+    page-break-inside: avoid;
+  }
+
+  /* Enhanced print optimization for executive PDF */
+  * {
+    background-color: white !important;
+    color: black !important;
+  }
+
+  /* Optimize page margins */
+  .space-y-8 > * {
+    margin-bottom: 16px;
+  }
+
+  /* Optimize grid layouts for print */
+  .grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+  }
+
+  /* Make all sections compact */
+  .rounded-lg, .rounded-xl, .card {
+    padding: 12px !important;
+    margin-bottom: 12px !important;
+    border: 1px solid #ccc !important;
+    box-shadow: none !important;
+  }
+
+  /* Optimize font sizes */
+  body {
+    font-size: 10px;
+    line-height: 1.2;
+  }
+
+  h1 { font-size: 20px !important; }
+  h2 { font-size: 14px !important; }
+  h3 { font-size: 12px !important; }
+
+  /* Print only key charts */
+  .chart-container {
+    max-height: 200px;
+    page-break-inside: avoid;
+  }
+
+  /* Reduce table font size */
+  table { font-size: 9px; }
+  th, td { padding: 4px; }
+
+  /* Hide badges and icons if needed, but keep text */
+  svg, img {
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+}
